@@ -1,6 +1,0 @@
-# Lets the example in example/ find ratpress.cls and ratpress-settings.tex in this folder.
-use Cwd;
-my $root = getcwd();
-$root =~ s{^/([a-zA-Z])/}{$1:/} if $^O =~ /cygwin|msys|MSWin32/;
-$root =~ s{/example$}{};
-ensure_path('TEXINPUTS', $root);
