@@ -1,0 +1,90 @@
+\documentclass{ratpress}
+
+\kicker{Example \textperiodcentered{} 2026}
+\title{A Short Demonstration of the Paper Style}
+\author{First Author and Second Author}
+\affiliation{Department of Physics and Technology, University of Bergen, Norway}
+\correspondence{first.author@example.org}
+\keywords{typesetting, mathematics, figures}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document exercises every part of the style: headings, mathematics, theorem-like environments, figures, tables, and references.
+Changing a variable in \texttt{ratpress-settings.tex} restyles all of it at once.
+\end{abstract}
+
+\section{Introduction}
+
+Laplacian eigenmaps build a low-dimensional embedding from a graph between data points \citep{belkin2003laplacian}.
+The embedding coordinates solve the generalised eigenproblem
+\begin{equation}
+  L\mathbf{v} = \lambda D\mathbf{v}, \qquad L = D - A,
+  \label{eq:eigenproblem}
+\end{equation}
+where \(A\) is the affinity matrix and \(D = \operatorname{diag}(A\mathbf{1})\) its degree matrix.
+Inline mathematics such as \(\int_{\mathcal{M}} \lVert \nabla f \rVert^2 \, dx\) sits comfortably within the line.
+
+\subsection{Statements}
+
+\begin{definition}[Affinity]
+  For phases \(\phi(t)\in\mathbb{T}^N\), the von Mises affinity between timepoints \(t\) and \(t'\) is
+  \(A_{tt'} = \exp\bigl(\kappa\,\frac{1}{N}\sum_{n}\cos(\phi_n(t)-\phi_n(t'))\bigr)\).
+\end{definition}
+
+\begin{ansatz}
+  Each mode is a complex trajectory \(z_p(t) = r_p(t)\,e^{i\theta_p(t)}\) whose phase advances steadily in time.
+\end{ansatz}
+
+\begin{assumption}
+  The phase state is confined to a low-dimensional manifold \(\mathcal{M}\subset\mathbb{T}^N\).
+\end{assumption}
+
+\begin{theorem}[Convergence]
+  \label{thm:convergence}
+  As the number of points grows and the bandwidth shrinks appropriately, the graph Laplacian converges to the Laplace--Beltrami operator on \(\mathcal{M}\).
+\end{theorem}
+
+\begin{proof}
+  The von Mises kernel is a Gaussian kernel on the torus up to a constant factor, so the classical argument carries over.
+\end{proof}
+
+\begin{lemma}
+  The largest eigenvalue of \(D^{-1/2}AD^{-1/2}\) is \(1\).
+\end{lemma}
+
+\begin{remark}
+  Theorem~\ref{thm:convergence} and equation~\eqref{eq:eigenproblem} are linked, and both links are clickable in the digital version.
+\end{remark}
+
+\section{Results}
+
+\FloatBarrier
+\begin{figure}[htbp]
+  \centering
+  \fbox{\rule{0pt}{4.5cm}\rule{0.8\linewidth}{0pt}}
+  \caption{\captiontitle{A placeholder figure.} Captions start with a short bold sentence saying what the figure shows, followed by the detail needed to read it.}
+  \label{fig:placeholder}
+\end{figure}
+
+Figure~\ref{fig:placeholder} shows a placeholder, and Table~\ref{tab:example} a small table in the style's table size.
+
+\begin{table}[htbp]
+  \centering
+  \caption{\captiontitle{An example table.} Table captions sit above the table.}
+  \label{tab:example}
+  \begin{tabular}{lrr}
+    \toprule
+    Condition & Mean & s.d. \\
+    \midrule
+    Rest  & 0.383 & 0.068 \\
+    Movie & 0.352 & 0.061 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\bibliography{example}
+
+\end{document}
