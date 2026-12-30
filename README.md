@@ -1,6 +1,6 @@
 # RatPress
 
-The LaTeX class used to typeset papers in RatPress, the working papers of [RatLabs Institute](https://ratlabs-institute.github.io/en/ratpress/).
+The LaTeX class used to typeset papers in [RatPress](https://ratlabs-institute.github.io/en/ratpress/), the press of RatLabs Institute.
 
 ## Files
 
@@ -8,6 +8,8 @@ The LaTeX class used to typeset papers in RatPress, the working papers of [RatLa
 | --- | --- |
 | `ratpress.cls` | The document class |
 | `ratpress-settings.tex` | Every style variable, with its default |
+
+The class compiles with pdfLaTeX and uses packages that come with a full TeX Live or MiKTeX install.
 
 ## Usage
 
