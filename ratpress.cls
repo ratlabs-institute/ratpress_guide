@@ -7,6 +7,9 @@
 % Options:
 %   digital  (default)  one-sided
 %   print               two-sided with a binding offset, blank pages left empty
+%
+% Copyright (c) 2026 Marat Akhmadejev.
+% Released under the GNU General Public License, version 3 or later (see LICENSE).
 
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{ratpress}[2026/11/30 v0.2 Clean, modern paper style]

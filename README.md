@@ -54,3 +54,8 @@ A `ratpress-settings.tex` next to the paper takes the place of the class's own c
 - **Captions** start with a short bold sentence, written with `\captiontitle{...}`, saying what the figure or table shows. Figure captions go below, table captions above.
 - **Figures and tables** are written between two paragraphs, near where they are discussed. They never interrupt a paragraph or move into the next section; `\rpfullpage{file}` in the preamble gives a figure its own page.
 - **Mathematics** has statement (`theorem`, `lemma`, `proposition`, `corollary`, `conjecture`), definition (`definition`, `assumption`, `ansatz`, `hypothesis`, `example`) and remark (`remark`, `note`) environments, each numbered separately.
+
+## Licence
+
+The class is copyright (c) 2026 Marat Akhmadejev and released under the GNU General Public License, version 3 or later (see `LICENSE`).
+The licence covers the class itself, so the papers you write with it are your own and can carry any licence you like.
