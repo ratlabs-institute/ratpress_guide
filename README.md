@@ -29,7 +29,7 @@ Put both files next to your paper, or on the TeX search path, and start the pape
 \end{document}
 ```
 
-Optional front matter: `\kicker{...}` for a small line above the title, `\correspondence{...}`, and `\latestversion{...}` for a link to the current version.
+Optional front matter: `\kicker{...}` for a small line above the title, `\correspondence{...}`, `\latestversion{...}` for a link to the current version, and `\licence{...}` for a licence line under the keywords.
 
 ## Settings
 
